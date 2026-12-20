@@ -1,0 +1,48 @@
+{
+  "title": "S1E7 - The Girl with the Sawfish Tattoo",
+  "description": "S1:E7 — Sesudah mencapai kesepakatan dengan musuh yang dikenal untuk menemukan Arlong, Luffy dan teman-temannya berlayar ke Kampung Coco dan mengetahui masa lalu misterius Nami.",
+  "tags": [
+    "Season 1",
+    "S1:E7"
+  ],
+  "sourceFile": "S01E007_THE GIRL WITH THE SAWFISH TATTOO.mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 626,
+      "default": true
+    },
+    {
+      "id": "english_cc",
+      "lang": "en",
+      "label": "English (CC)",
+      "file": "subs/english_cc.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 736,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S1E7",
+  "createdAt": "2026-01-01T11:54:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
